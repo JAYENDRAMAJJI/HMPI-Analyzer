@@ -1,0 +1,16 @@
+location,latitude,longitude,Arsenic (As),Lead (Pb),Cadmium (Cd),Mercury (Hg),Chromium (Cr),Copper (Cu)
+Mumbai Industrial Zone,19.0760,72.8777,0.008,0.012,0.002,0.0008,0.035,1.2
+Delhi NCR Manufacturing,28.7041,77.1025,0.015,0.018,0.004,0.0012,0.055,2.1
+Chennai Coastal Area,13.0827,80.2707,0.006,0.009,0.001,0.0005,0.025,0.8
+Kolkata Urban Center,22.5726,88.3639,0.012,0.015,0.003,0.001,0.045,1.8
+Bangalore Tech Hub,12.9716,77.5946,0.005,0.007,0.0015,0.0004,0.02,0.6
+Hyderabad Pharma City,17.3850,78.4867,0.009,0.011,0.0025,0.0007,0.03,1.1
+Pune Auto Cluster,18.5204,73.8567,0.011,0.014,0.0035,0.0009,0.04,1.5
+Ahmedabad Textile Zone,23.0225,72.5714,0.007,0.010,0.002,0.0006,0.028,0.9
+Jaipur Heritage District,26.9124,75.7873,0.004,0.006,0.001,0.0003,0.018,0.5
+Lucknow Government Area,26.8467,80.9462,0.010,0.013,0.003,0.0008,0.038,1.3
+Surat Diamond Hub,21.1702,72.8311,0.013,0.016,0.0038,0.0011,0.048,1.9
+Kanpur Industrial Belt,26.4499,80.3319,0.014,0.017,0.0042,0.0013,0.052,2.0
+Nagpur Commercial Zone,21.1458,79.0882,0.006,0.008,0.0018,0.0005,0.022,0.7
+Indore Business District,22.7196,75.8577,0.009,0.012,0.0028,0.0008,0.032,1.0
+Bhopal Administrative Area,23.2599,77.4126,0.007,0.009,0.0022,0.0006,0.026,0.85

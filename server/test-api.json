@@ -1,0 +1,23 @@
+{
+  "samples": [
+    {
+      "id": "test1",
+      "location": "Test Location",
+      "latitude": "40.7128",
+      "longitude": "-74.0060",
+      "hmpi": "150.5",
+      "classification": "Moderate pollution",
+      "metalResults": [
+        {
+          "name": "Arsenic (As)",
+          "concentration": 0.02,
+          "standard": 0.01,
+          "qi": "200",
+          "weightage": 0.25,
+          "weightedQi": "50"
+        }
+      ]
+    }
+  ],
+  "title": "Test Calculation"
+}
